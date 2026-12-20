@@ -6,7 +6,7 @@ This repository has the Python code and results for the data-quality check and e
 
 The Kopi Lima business data is the setting in which AI agents receive tasks and generate plans. This EDA checks that the data is fit for that purpose. It also gives baseline figures (such as typical order values, margins and peak hours) that inform the Standard Operating Procedures (SOPs) and the task prompts given to the agents.
 
-- **Author:** [MOK KER QIN] ([SD24032])
+- **Author:** MOK KER QIN (SD24032)
 - **Report version:** `v1.0-submission`
 
 ---
@@ -17,9 +17,7 @@ The Kopi Lima business data is the setting in which AI agents receive tasks and 
 .
 ├── README.md
 ├── requirements.txt
-├── .gitignore           # Keeps the CSV data files out of the repository
-├── eda.ipynb            # Code and saved outputs (displayed directly by GitHub)
-├── eda_results.pdf      # The same notebook exported as a PDF
+├── DSP1_EDA.ipynb       # Code and saved outputs
 └── images/              # The six EDA graphs
     ├── graph1_order_value.png
     ├── graph2_item_margin.png
@@ -29,13 +27,13 @@ The Kopi Lima business data is the setting in which AI agents receive tasks and 
     └── graph6_orders_by_hour.png
 ```
 
-**To view the results without running anything**, open `eda.ipynb` on GitHub. If the preview doesn't load, open `eda_results.pdf`.
+**To view the results without running anything**, open `DSP1_EDA.ipynb` on GitHub.
 
 ---
 
 ## Data
 
-The dataset was provided by the industry partner, Kopi Lima, and **is not included in this repository**. Supervisors and examiners can get it from the author on request.
+The dataset was provided by the industry partner and **is not included in this repository**. Please get it from the author on request.
 
 | File | Description | Rows | Columns |
 |---|---|---|---|
@@ -51,10 +49,10 @@ The dataset was provided by the industry partner, Kopi Lima, and **is not includ
    ```bash
    pip install -r requirements.txt
    ```
-2. Put `items.csv`, `outlets.csv` and `transactions_full.csv` in the same folder as `eda.ipynb`.
+2. Put `items.csv`, `outlets.csv` and `transactions_full.csv` in the same folder as `DSP1_EDA.ipynb`.
 3. Open the notebook and run all cells:
    ```bash
-   jupyter notebook eda.ipynb
+   jupyter notebook DSP1_EDA.ipynb
    ```
 
 The graphs are saved to the `images/` folder.
@@ -134,4 +132,4 @@ Trading runs from 7am to 9pm and peaks at 8–9am.
 
 ## Licence
 
-["All rights reserved. For academic assessment only."]
+All rights reserved. For academic assessment only.
