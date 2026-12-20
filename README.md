@@ -33,7 +33,7 @@ The Kopi Lima business data is the setting in which AI agents receive tasks and 
 
 ## Data
 
-The dataset was provided by the industry partner and **is not included in this repository**. Please get it from the author on request.
+The dataset was provided by the industry partner and **is not included in this repository**. The dataset is not publicly available, but it can be provided by the author upon request.
 
 | File | Description | Rows | Columns |
 |---|---|---|---|
