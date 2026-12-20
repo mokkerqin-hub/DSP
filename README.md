@@ -87,42 +87,42 @@ Each dataset is loaded separately (`items`, `outlets`, `transactions`), and for 
 ## Part 2: Exploratory Data Analysis
 
 ### Graph 1: Distribution of Order Value
-**Purpose:** Shows how much a typical order costs. The percentiles set the refund approval limit in the SOP.
+**Purpose:** To show how much a typical order costs. The percentiles set the refund approval limit in the SOP.
 
 ![Distribution of Order Value](images/graph1_order_value.png)
 
 The median order is RM14.50. 95% of orders are under RM38.80, and the largest order is RM98.80.
 
 ### Graph 2: Profit Margin by Item
-**Purpose:** Shows which items have thin margins. The lowest margin sets the price and discount floor in the SOP.
+**Purpose:** To show which items have thin margins. The lowest margin sets the price and discount floor in the SOP.
 
 ![Profit Margin by Item](images/graph2_item_margin.png)
 
 Margins range from 20% to 78%. Nasi Lemak Biasa, Fresh Orange, Curry Laksa and Half Boiled Eggs are all close to 20%.
 
 ### Graph 3: Total Revenue by Item
-**Purpose:** Shows the best and worst sellers. Changes to top sellers are high-impact; promotions on slow sellers are low risk.
+**Purpose:** To show the best and worst sellers. Changes to top sellers are high-impact while promotions on slow sellers are low risk.
 
 ![Total Revenue by Item](images/graph3_item_revenue.png)
 
 Nasi Lemak Ayam, Chicken Chop and Latte bring in the most revenue. Matcha Croissant, Matcha Latte and Vegan Nasi Lemak bring in the least.
 
 ### Graph 4: Revenue Share by Outlet and by Channel
-**Purpose:** Shows which outlets and channels matter most. This sets the scope rules in the SOP (one outlet vs all outlets, delivery apps).
+**Purpose:** To show which outlets and channels matter most. This sets the scope rules in the SOP (one outlet vs all outlets, delivery apps).
 
 ![Revenue Share by Outlet and by Channel](images/graph4_outlet_channel.png)
 
 TTDI brings in 33% of revenue and Cheras 17%. Dine-in brings in 53%, and GrabFood and Foodpanda together bring in 29%.
 
 ### Graph 5: Daily Revenue Over Time and Orders by Day of Week
-**Purpose:** Sets the normal daily revenue range for the SOP (for example, promotion budgets) and shows quieter days that suit promotion tasks.
+**Purpose:** Can be used to set the normal daily revenue range for the SOP (for example, promotion budgets) and shows quieter days that suit promotion tasks.
 
 ![Daily Revenue Over Time and Orders by Day of Week](images/graph5_daily_revenue.png)
 
 Daily revenue averages about RM10,100. Tuesday has about a third fewer orders than other days, at every outlet.
 
 ### Graph 6: Number of Orders by Hour of Day
-**Purpose:** Shows opening hours and peak times. This sets time rules in the SOP (for example, no price changes during peak hours).
+**Purpose:** To show opening hours and peak times. This sets time rules in the SOP (for example, no price changes during peak hours).
 
 ![Number of Orders by Hour of Day](images/graph6_orders_by_hour.png)
 
